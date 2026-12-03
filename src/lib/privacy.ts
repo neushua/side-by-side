@@ -1,0 +1,2 @@
+export const PRIVACY_STATEMENT =
+  "Neushua Studio has no server. API keys are stored only in chrome.storage.local on this device. They are sent only to the provider you call, and they are never logged. Prompts and page selections are not saved. Each request goes straight from this browser to OpenAI, Anthropic, Google Gemini, or OpenRouter. The trial record stores counts, model ids, latency, token totals, estimated cost, and your survey answer.";
